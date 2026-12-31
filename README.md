@@ -50,3 +50,7 @@ The model uses international match data only.
  
 ## Skills this applies to other problems
 Data extraction, cleaning, metric design, sensitivity testing and dashboarding, for any decision that means ranking options from raw records.
+
+<h2>👨‍💻 Author</h2>
+
+[Ashutosh Tare](https://github.com/ashutoshtare07) | Data Analyst | Data Engineer | Data Science Enthusiast
