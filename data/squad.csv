@@ -1,0 +1,42 @@
+id,name,bat,bowl,role,score,selected
+ba607b88,V Kohli,82.5,0.0,batter,82.5,True
+5b7ab5a9,CV Varun,0.0,79.3,spinner,79.3,True
+244048f6,Arshdeep Singh,0.0,74.8,pacer,74.8,True
+b4b99816,Shubman Gill,72.9,0.0,batter,72.9,True
+b17e2f24,KL Rahul,71.2,0.0,keeper,71.2,True
+77b1aa15,Harshit Rana,0.0,70.2,pacer,70.2,True
+8d2c70ad,Kuldeep Yadav,0.0,68.8,spinner,68.8,False
+740742ef,RG Sharma,67.5,0.0,batter,67.5,True
+462411b3,JJ Bumrah,0.0,62.9,pacer,62.9,True
+2e171977,AR Patel,24.2,88.9,bowler,56.5,False
+85ec8e33,SS Iyer,39.9,0.0,batter,39.9,True
+99258814,Gurnoor Brar,0.0,38.0,pacer,38.0,False
+45a43fe2,RD Gaikwad,37.5,0.0,batter,37.5,True
+752f7486,Ishan Kishan,27.4,0.0,batter,27.4,False
+8cf9814c,Mohammed Shami,0.0,53.0,,26.5,False
+fe93fd9d,RA Jadeja,0.0,46.0,allrounder,23.0,True
+f19ccfad,Washington Sundar,0.0,44.4,,22.2,False
+7c3c0337,Auqib Nabi,0.0,22.0,pacer,22.0,False
+85e0cf10,M Prasidh Krishna,0.0,44.0,,22.0,False
+2f49c897,Mohammed Siraj,0.0,41.0,,20.5,False
+dbe50b21,HH Pandya,5.6,34.9,allrounder,20.2,True
+b0482a1d,Tilak Varma,7.5,0.0,batter,7.5,False
+f29185a1,Abhishek Sharma,9.2,5.4,,7.3,False
+a4e37e47,S Dube,6.4,5.4,batter,6.4,False
+470f446b,V Suryavanshi,6.1,0.0,batter,6.1,False
+a4cc73aa,SV Samson,5.6,0.0,keeper,5.6,True
+271f83cd,SA Yadav,4.7,0.0,batter,4.7,False
+b1ad996b,MP Yadav,0.0,4.7,pacer,4.7,False
+df064e1a,Ravi Bishnoi,0.0,4.4,spinner,4.4,False
+80b2fb19,Prince Yadav,0.0,3.8,pacer,3.8,False
+aad0c365,Nithish Kumar Reddy,0.0,7.1,allrounder,3.6,True
+0a509d6b,RK Singh,1.9,0.0,batter,1.9,False
+2e81a32d,B Kumar,0.0,0.9,spinner,0.9,False
+970ddd24,Suryansh Shedge,0.0,0.0,allrounder,0.0,False
+800d2d97,JM Sharma,0.0,0.0,keeper,0.0,False
+4b31f3a3,Yash Thakur,0.0,0.0,pacer,0.0,False
+50c09020,Ashok Sharma,0.0,0.0,pacer,0.0,False
+6c19c6e5,YBK Jaiswal,0.0,0.0,batter,0.0,False
+bcf325d2,Dhruv Jurel,0.0,0.0,keeper,0.0,False
+fcc21ace,A Kamboj,0.0,0.0,allrounder,0.0,False
+fffa744b,Naman Dhir,0.0,0.0,allrounder,0.0,False
